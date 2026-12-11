@@ -124,7 +124,7 @@ void draw(float v) {
 void setup() {
   auto cfg = M5.config();
   M5.begin(cfg);
-  M5.Display.setRotation(1);
+  M5.Display.setRotation(0);
   M5.Display.setBrightness(128);
 
   analogReadResolution(12);   // 減衰の初期値は 11dB（約 0〜3.1V を測定可能）
